@@ -1,5 +1,5 @@
 {
- "updated": 1798131013,
+ "updated": 1798134224,
  "matched": [
   {
    "ticker": "KXSB",
@@ -1124,6 +1124,13 @@
    "reason": "exclude keyword 'sportsmanship'"
   },
   {
+   "ticker": "KXNBASLAMDUNKQUAL",
+   "title": "NBA All-Star Slam Dunk Contest Participants",
+   "sport": "NBA",
+   "kind": "Other",
+   "reason": "exclude keyword 'all-star'"
+  },
+  {
    "ticker": "KXNBASLAMDUNK",
    "title": "NBA Slam Dunk Contest Winner",
    "sport": "NBA",
@@ -1332,6 +1339,13 @@
    "sport": "NBA",
    "kind": "Other",
    "reason": "exclude keyword '3rd team'"
+  },
+  {
+   "ticker": "KXNBA3PTCONTESTQUAL",
+   "title": "NBA All-Star 3-Point Contest Participants",
+   "sport": "NBA",
+   "kind": "Other",
+   "reason": "exclude keyword '3-point contest'"
   },
   {
    "ticker": "KXNBA3PTCONTEST",

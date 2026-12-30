@@ -1,5 +1,5 @@
 {
- "updated": 1798639672,
+ "updated": 1798665327,
  "matched": [
   {
    "ticker": "KXSB",
@@ -126,6 +126,13 @@
    "sport": "NHL",
    "kind": "Champion",
    "reason": "keyword 'stanley cup'"
+  },
+  {
+   "ticker": "KXNFLWCSB",
+   "title": "NFL Wild Card Team to Win Championship",
+   "sport": "NFL",
+   "kind": "Champion",
+   "reason": "keyword 'champion'"
   },
   {
    "ticker": "KXNFLSBMVPQB",
